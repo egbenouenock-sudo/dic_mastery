@@ -1,2 +1,2 @@
-# dic_mastery
+# Maitrise de dictionnaire 
 maitrise de la manulation des dictionnaire 
